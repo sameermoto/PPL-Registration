@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PPL 2026 – Player Registration</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        padding: 20px;
+    }
+
+    .form-container {
+        max-width: 460px;
+        background: #ffffff;
+        padding: 28px;
+        margin: auto;
+        border-radius: 12px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+        text-align: center;
+        color: #1e3c72;
+        margin-bottom: 10px;
+    }
+
+    .subtitle {
+        text-align: center;
+        font-size: 14px;
+        color: #555;
+        margin-bottom: 20px;
+    }
+
+    label {
+        font-weight: 600;
+        display: block;
+        margin-top: 15px;
+        color: #333;
+    }
+
+    label span {
+        color: red;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 11px;
+        margin-top: 6px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+    }
+
+    input:focus, select:focus {
+        outline: none;
+        border-color: #2a5298;
+        box-shadow: 0 0 4px rgba(42,82,152,0.4);
+    }
+
+    button {
+        width: 100%;
+        padding: 14px;
+        margin-top: 25px;
+        background: #27ae60;
+        color: #fff;
+        font-size: 17px;
+        font-weight: bold;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #219150;
+    }
+
+    .note {
+        font-size: 13px;
+        color: #555;
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .footer-note {
+        font-size: 12px;
+        text-align: center;
+        margin-top: 10px;
+        color: #888;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="form-container">
+    <h2>🏏 Pasarani Premier League 🏏</h2>
+    <div class="subtitle">PPL Season-6 Player Registration</div>
+
+    <form method="post" enctype="multipart/form-data">
+
+        <label>Player Full Name <span>*</span></label>
+        <input type="text" name="player_name" placeholder="Enter full name" required>
+
+        <label>Player Category <span>*</span></label>
+        <select name="category" required>
+            <option value="">-- Select Category --</option>
+            <option>Batsman</option>
+            <option>Bowler</option>
+            <option>All Rounder</option>
+        </select>
+
+        <label>Mobile Number <span>*</span></label>
+        <input type="tel" name="mobile" pattern="[0-9]{10}" placeholder="10 digit mobile number" required>
+
+        <label>Area <span>*</span></label>
+        <select name="area" required>
+            <option value="">-- Select Area --</option>
+            <option>Aalewat</option>
+            <option>Bhairavnath Nagar</option>
+            <option>Bindhast</option>
+            <option>Kamaji Maal</option>
+            <option>Khatik Aali</option>
+            <option>Kolan</option>
+            <option>Madhali Aali</option>
+            <option>Malkampeth</option>
+            <option>Nawab Bangla</option>
+            <option>Rajewadi</option>
+            <option>Varchi Aali</option>
+            <option>Vetal Maal</option>
+        </select>
+
+        <label>Upload Player Photo <span>*</span></label>
+        <input type="file" name="photo" accept="image/*" required>
+
+        <button type="submit">Register Player</button>
+
+        <div class="note">
+            Registration Fee will be collected after submission
+        </div>
+
+        <div class="footer-note">
+            📸 Photo should be clear and camera facing
+        </div>
+
+    </form>
+</div>
+
+</body>
+</html>
